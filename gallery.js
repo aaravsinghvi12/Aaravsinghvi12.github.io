@@ -42,6 +42,16 @@ function display(){
   button.className='tile';
   button.setAttribute('aria-label','Open '+p.title);
   button.onclick=()=>{i=n;openView()};
+  // Keep the credit in the lower right when a square preview crops the original.
+  img.onload=()=>{
+   const ratio=img.naturalWidth/img.naturalHeight;
+   if(p.title==='Orion'||(ratio>=0.87&&ratio<1.36)){
+    img.style.objectPosition='right bottom';
+   }else{
+    if(ratio>=1.36)img.style.objectPosition=Math.min(50,100*(1-0.34/(ratio-1)))+'% center';
+    button.classList.add('preview-credit');
+   }
+  };
   img.alt=p.alt;img.loading=n<6?'eager':'lazy';img.decoding='async';img.src=p.src;
   const title=document.createElement('span');title.textContent=p.title;
   button.append(img,title);tiles.append(button);

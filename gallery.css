@@ -90,3 +90,7 @@ body,header,#filters{background:var(--night);color:var(--ink)}
 @media(max-width:700px){.profile{grid-template-columns:1fr;gap:26px;padding:16px 6vw 28px}.profile img{height:28svh}.profile p{margin:16px 0}}
 
 #bio a,.profile a{display:block;width:fit-content;max-width:100%;overflow-wrap:anywhere;line-height:1.6;margin-top:10px}
+
+.tile{container-type:inline-size}
+.tile.preview-credit::after{content:"© Aarav Singhvi";position:absolute;right:3%;bottom:3%;font:3.3cqw/1.2 Arial,sans-serif;color:rgba(255,255,255,.76);letter-spacing:.06em;text-shadow:0 1px 2px #000;pointer-events:none}
+.tile span{padding-bottom:max(24px,9cqw)}
