@@ -856,19 +856,19 @@ const photos=[
   "series": "Nature"
  },
  {
-  "src": "photos-2/p-concert.webp",
-  "title": "Javed Ali Concert",
-  "group": "Concert",
-  "url": "https://www.instagram.com/aaravsinghvi12/p/DfSxRkNCExu/?img_index=2",
-  "alt": "A performer amid red confetti on a dark stage",
-  "series": "Concert"
- },
- {
   "src": "photos-2/frame-00-03.webp",
   "title": "Javed Ali Concert · 03",
   "group": "Concert",
   "url": "https://www.instagram.com/aaravsinghvi12/p/DfSxRkNCExu/?img_index=3",
   "alt": "Javed Ali Concert · 03",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1561.webp",
+  "title": "Javed Ali Concert · 1561",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A singer against a red stage graphic and warm spotlights",
   "series": "Concert"
  },
  {
@@ -880,27 +880,19 @@ const photos=[
   "series": "Concert"
  },
  {
-  "src": "photos-2/frame-00-05.webp",
-  "title": "Javed Ali Concert · 05",
+  "src": "concert-1565.webp",
+  "title": "Javed Ali Concert · 1565",
   "group": "Concert",
-  "url": "https://www.instagram.com/aaravsinghvi12/p/DfSxRkNCExu/?img_index=5",
-  "alt": "Javed Ali Concert · 05",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The band performing under a wash of red light",
   "series": "Concert"
  },
  {
-  "src": "photos-2/frame-00-06.webp",
-  "title": "Javed Ali Concert · 06",
+  "src": "concert-1568.webp",
+  "title": "Javed Ali Concert · 1568",
   "group": "Concert",
-  "url": "https://www.instagram.com/aaravsinghvi12/p/DfSxRkNCExu/?img_index=6",
-  "alt": "Javed Ali Concert · 06",
-  "series": "Concert"
- },
- {
-  "src": "photos-2/frame-00-07.webp",
-  "title": "Javed Ali Concert · 07",
-  "group": "Concert",
-  "url": "https://www.instagram.com/aaravsinghvi12/p/DfSxRkNCExu/?img_index=7",
-  "alt": "Javed Ali Concert · 07",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "Blue stage haze and a bright screen behind the singer",
   "series": "Concert"
  },
  {
@@ -912,6 +904,30 @@ const photos=[
   "series": "Concert"
  },
  {
+  "src": "concert-1571.webp",
+  "title": "Javed Ali Concert · 1571",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer beneath crossing beams of red light",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1572.webp",
+  "title": "Javed Ali Concert · 1572",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A wide view of the stage and crowd framed by the lighting rig",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1574.webp",
+  "title": "Javed Ali Concert · 1574",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "Musicians in blue light against a red backdrop",
+  "series": "Concert"
+ },
+ {
   "src": "photos-2/frame-00-09.webp",
   "title": "Javed Ali Concert · 09",
   "group": "Concert",
@@ -920,11 +936,459 @@ const photos=[
   "series": "Concert"
  },
  {
+  "src": "photos-2/frame-00-07.webp",
+  "title": "Javed Ali Concert · 07",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/p/DfSxRkNCExu/?img_index=7",
+  "alt": "Javed Ali Concert · 07",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1583.webp",
+  "title": "Javed Ali Concert · 1583",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer and band surrounded by violet light",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1586.webp",
+  "title": "Javed Ali Concert · 1586",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "Golden confetti above the audience",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1587.webp",
+  "title": "Javed Ali Concert · 1587",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer reaching toward the audience under purple stage lights",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1588.webp",
+  "title": "Javed Ali Concert · 1588",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A plume of smoke beside a black and white stage projection",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1589.webp",
+  "title": "Javed Ali Concert · 1589",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer in front of a glowing orange screen",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1590.webp",
+  "title": "Javed Ali Concert · 1590",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "Fire imagery lighting the stage behind the musicians",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1592.webp",
+  "title": "Javed Ali Concert · 1592",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer in a narrow beam of cool light",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1597.webp",
+  "title": "Javed Ali Concert · 1597",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "White spotlights crossing above the band",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1599.webp",
+  "title": "Javed Ali Concert · 1599",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer and band beneath yellow beams",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1602.webp",
+  "title": "Javed Ali Concert · 1602",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The stage framed by silhouettes with flames on the screen",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1603.webp",
+  "title": "Javed Ali Concert · 1603",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A single blue light on a dark stage",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1605.webp",
+  "title": "Javed Ali Concert · 1605",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer framed by orange lights and the crowd",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1607.webp",
+  "title": "Javed Ali Concert · 1607",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A view past the audience toward a blue stage",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1609.webp",
+  "title": "Javed Ali Concert · 1609",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer leaning back with a microphone under a spotlight",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1613.webp",
+  "title": "Javed Ali Concert · 1613",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A side view of the singer in red light",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1614.webp",
+  "title": "Javed Ali Concert · 1614",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer pointing toward the crowd through stage haze",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1615.webp",
+  "title": "Javed Ali Concert · 1615",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer leaning back beneath violet lights",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1616.webp",
+  "title": "Javed Ali Concert · 1616",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer framed by a dark metal truss",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1622.webp",
+  "title": "Javed Ali Concert · 1622",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer extending one arm against a black backdrop",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1623.webp",
+  "title": "Javed Ali Concert · 1623",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer gesturing under a narrow spotlight",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1624.webp",
+  "title": "Javed Ali Concert · 1624",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A side view of the singer reaching out with an open hand",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1628.webp",
+  "title": "Javed Ali Concert · 1628",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The band behind the singer on a red stage",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1629.webp",
+  "title": "Javed Ali Concert · 1629",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A full-length view of the singer reaching toward the audience",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1630.webp",
+  "title": "Javed Ali Concert · 1630",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "Audience phone lights across a wide view of the stage",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1631.webp",
+  "title": "Javed Ali Concert · 1631",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "Diagonal white spotlights sweeping across the stage",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1633.webp",
+  "title": "Javed Ali Concert · 1633",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A distant performer against a dark stage",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1634.webp",
+  "title": "Javed Ali Concert · 1634",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer framed by green light and haze",
+  "series": "Concert"
+ },
+ {
+  "src": "photos-2/frame-00-06.webp",
+  "title": "Javed Ali Concert · 06",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/p/DfSxRkNCExu/?img_index=6",
+  "alt": "Javed Ali Concert · 06",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1637.webp",
+  "title": "Javed Ali Concert · 1637",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer in the distance against red lights",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1643.webp",
+  "title": "Javed Ali Concert · 1643",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer and musicians under blue and purple lights",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1644.webp",
+  "title": "Javed Ali Concert · 1644",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer in profile beneath green beams",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1645.webp",
+  "title": "Javed Ali Concert · 1645",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer holding a microphone in green light",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1647.webp",
+  "title": "Javed Ali Concert · 1647",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer with arms spread in a pool of green light",
+  "series": "Concert"
+ },
+ {
   "src": "photos-2/frame-00-10.webp",
   "title": "Javed Ali Concert · 10",
   "group": "Concert",
   "url": "https://www.instagram.com/aaravsinghvi12/p/DfSxRkNCExu/?img_index=10",
   "alt": "Javed Ali Concert · 10",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1653.webp",
+  "title": "Javed Ali Concert · 1653",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A side view of the singer reaching across the stage",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1654.webp",
+  "title": "Javed Ali Concert · 1654",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A profile of the singer between stage supports",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1656.webp",
+  "title": "Javed Ali Concert · 1656",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer raising a microphone under red lights",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1657.webp",
+  "title": "Javed Ali Concert · 1657",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer lit against a nearly black background",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1666.webp",
+  "title": "Javed Ali Concert · 1666",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer raising an arm above the band",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1669.webp",
+  "title": "Javed Ali Concert · 1669",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer facing the crowd under amber lights",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1670.webp",
+  "title": "Javed Ali Concert · 1670",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A wide shot of the band under red lights",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1671.webp",
+  "title": "Javed Ali Concert · 1671",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A burst of white stage smoke near the performers",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1672.webp",
+  "title": "Javed Ali Concert · 1672",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer with arms outstretched beneath a red screen",
+  "series": "Concert"
+ },
+ {
+  "src": "photos-2/frame-00-05.webp",
+  "title": "Javed Ali Concert · 05",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/p/DfSxRkNCExu/?img_index=5",
+  "alt": "Javed Ali Concert · 05",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1684.webp",
+  "title": "Javed Ali Concert · 1684",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "Golden confetti and red beams over the crowd",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1685.webp",
+  "title": "Javed Ali Concert · 1685",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "Confetti floating over audience silhouettes",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1686.webp",
+  "title": "Javed Ali Concert · 1686",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer pointing into the crowd in a white spotlight",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1687.webp",
+  "title": "Javed Ali Concert · 1687",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer lifting an arm on a dark stage",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1688.webp",
+  "title": "Javed Ali Concert · 1688",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer walking across the stage with a microphone",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1691.webp",
+  "title": "Javed Ali Concert · 1691",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer pointing across a blue-lit stage",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1693.webp",
+  "title": "Javed Ali Concert · 1693",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "Stage silhouettes against a bright blue screen",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1694.webp",
+  "title": "Javed Ali Concert · 1694",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The band under violet lights with a pink silhouette behind them",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1697.webp",
+  "title": "Javed Ali Concert · 1697",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "A distant view of the illuminated stage",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1705.webp",
+  "title": "Javed Ali Concert · 1705",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "The singer performing in blue haze",
+  "series": "Concert"
+ },
+ {
+  "src": "photos-2/p-concert.webp",
+  "title": "Javed Ali Concert",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/p/DfSxRkNCExu/?img_index=2",
+  "alt": "A performer amid red confetti on a dark stage",
+  "series": "Concert"
+ },
+ {
+  "src": "concert-1714.webp",
+  "title": "Javed Ali Concert · 1714",
+  "group": "Concert",
+  "url": "https://www.instagram.com/aaravsinghvi12/",
+  "alt": "Confetti and amber lights above the audience",
   "series": "Concert"
  }
 ];
