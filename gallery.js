@@ -8,11 +8,37 @@ function home(){location.hash="home";route()}
 const wrap=n=>(n+list.length)%list.length;
 
 const groups=['About','Space','Concert','Skies','Street','Architecture','Nature'];
+const filterPanel=document.createElement('div');
+filterPanel.className='filterPanel';
+filters.before(filterPanel);
+const places=document.createElement('div');
+places.className='places';
+places.setAttribute('role','group');
+places.setAttribute('aria-label','Street collections');
+filterPanel.append(filters,places);
+const streetLocations={
+ 'Show all':null,
+ 'Old City':['Old City'],
+ 'Mandai':['Mandai Market','Mandai Rickshaws'],
+ 'Pune Uni':['Pune University'],
+ 'Chappan':['Chappan']
+};
+let place='Show all';
+for(const name of Object.keys(streetLocations)){
+ const b=document.createElement('button');
+ b.textContent=name;
+ b.onclick=()=>{
+  place=name;
+  display();
+  window.scrollTo({top:0,behavior:'instant'});
+ };
+ places.append(b);
+}
 for(const name of groups){
  const b=document.createElement('button');
  b.textContent=name;
  b.onclick=()=>{
-  category=name;
+  category=name;place='Show all';
 
   display();
   b.scrollIntoView({block:'nearest',inline:'center'});
@@ -23,7 +49,10 @@ for(const name of groups){
 function display(){
  for(const b of filters.children)b.setAttribute('aria-pressed',b.textContent===category);
 
- list=photos.filter(p=>p.group===category);
+ places.hidden=category!=='Street';
+ for(const b of places.children)b.setAttribute('aria-pressed',b.textContent===place);
+ const selected=category==='Street'?streetLocations[place]:null;
+ list=photos.filter(p=>p.group===category&&(!selected||selected.includes(p.series)));
  if(category==='About'){
   const section=document.createElement('section');
   section.className='profile';
@@ -68,7 +97,7 @@ function paint(){$('locate').textContent=z>1?'Show full Orion':'Locate Orion Neb
 }
 function resetZoom(){z=1;x=y=0;paint()}
 function scaleBy(f,cx=0,cy=0){let old=z;z=Math.min(6,Math.max(1,z*f));x=cx+(x-cx)*z/old;y=cy+(y-cy)*z/old;paint()}
-function loadImage(){ $('source').href=list[i].url;$('source').textContent=list[i].title+' ↗';$('locate').hidden=list[i].src!=='photos-1/p-orion.webp';large.src=list[i].src;large.alt=list[i].alt;resetZoom()}
+function loadImage(){ $('source').href=list[i].url;$('source').textContent=list[i].title+' ↗';$('locate').hidden=list[i].src!=='photos-1/photos-1/p-orion.webp';large.src=list[i].src;large.alt=list[i].alt;resetZoom()}
 function openView(){viewer.showModal();loadImage()}
 viewer.onclose=()=>{points.clear();swipe=null};
 stage.onwheel=e=>{e.preventDefault();scaleBy(Math.exp(-e.deltaY*.0018),e.clientX-stage.clientWidth/2,e.clientY-stage.clientHeight/2)};

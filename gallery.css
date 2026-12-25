@@ -94,3 +94,11 @@ body,header,#filters{background:var(--night);color:var(--ink)}
 .tile{container-type:inline-size}
 .tile.preview-credit::after{content:"© Aarav Singhvi";position:absolute;right:3%;bottom:3%;font:3.3cqw/1.2 Arial,sans-serif;color:rgba(255,255,255,.76);letter-spacing:.06em;text-shadow:0 1px 2px #000;pointer-events:none}
 .tile span{padding-bottom:max(24px,9cqw)}
+
+.filterPanel{position:sticky;top:0;z-index:2;background:var(--night)}
+.filterPanel #filters{position:static}
+.places:not([hidden]){display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:clamp(14px,3vw,36px);padding:0 4px 14px}
+.places button{padding:9px 0;color:#b8bbc2;font-size:14px;border-bottom:2px solid transparent}
+.places button[aria-pressed=true]{color:#fff;border-color:currentColor}
+.places button:hover{opacity:1;color:white}
+@media(max-width:560px){.places:not([hidden]){gap:3.1vw;padding-bottom:10px}.places button{font-size:clamp(12px,3.4vw,14px)}}
