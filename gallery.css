@@ -102,3 +102,18 @@ body,header,#filters{background:var(--night);color:var(--ink)}
 .places button[aria-pressed=true]{color:#fff;border-color:currentColor}
 .places button:hover{opacity:1;color:white}
 @media(max-width:560px){.places:not([hidden]){gap:3.1vw;padding-bottom:10px}.places button{font-size:clamp(12px,3.4vw,14px)}}
+
+@media (prefers-reduced-motion:no-preference){
+ ::view-transition-old(root){animation:scene-out 420ms ease-in both;mix-blend-mode:normal}
+ ::view-transition-new(root){animation:scene-in 540ms cubic-bezier(.22,.8,.32,1) both;mix-blend-mode:normal}
+ .heroTitle{animation:rise 670ms cubic-bezier(.2,.75,.25,1) both}
+ .profile,.places:not([hidden]){animation:rise 360ms ease-out both}
+ .tile:nth-child(-n+9){animation:rise 330ms var(--delay,0ms) cubic-bezier(.22,.75,.3,1) backwards}
+ #viewer[open],#bio[open]{animation:open-photo 280ms cubic-bezier(.2,.8,.3,1) both}
+ #viewer[open]::backdrop,#bio[open]::backdrop{animation:fade 230ms ease-out both}
+}
+@keyframes scene-out{to{opacity:0;transform:scale(1.035)}}
+@keyframes scene-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes open-photo{from{opacity:0;transform:scale(.975)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}

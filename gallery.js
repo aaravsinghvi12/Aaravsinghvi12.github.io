@@ -1,10 +1,10 @@
-const $=id=>document.getElementById(id),about=$('bio'),viewer=$('viewer'),work=$('portfolio'),large=$('large'),stage=$('stage'),sky=$('sky'),intro=$('intro'),filters=$('filters'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id),about=$('bio'),viewer=$('viewer'),work=$('portfolio'),large=$('large'),stage=$('stage'),sky=$('sky'),intro=$('intro'),filters=$('filters'),motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
 $('mark').append(document.querySelector('.brand svg').cloneNode(true));
 let list=[],i=0,category='About';
 function play(){sky.muted=true;sky.play().catch(()=>{sky.pause()})}
-new IntersectionObserver(([e])=>{if(e.intersectionRatio>0.05){if(!reduce)play()}else sky.pause()},{threshold:0.05}).observe(intro);
-function enter(){category="About";if(location.hash!=="#work")location.hash="work";route()}
-function home(){location.hash="home";route()}
+new IntersectionObserver(([e])=>{if(e.intersectionRatio>0.05){if(!motionPreference.matches)play()}else sky.pause()},{threshold:0.05}).observe(intro);
+function enter(){category="About";if(location.hash!=="#work")location.hash="work";else route()}
+function home(){location.hash="home"}
 const wrap=n=>(n+list.length)%list.length;
 
 const groups=['About','Space','Concert','Skies','Street','Architecture','Nature'];
@@ -69,6 +69,7 @@ function display(){
  list.forEach((p,n)=>{
   const button=document.createElement('button'),img=new Image();
   button.className='tile';
+  if(n<9)button.style.setProperty('--delay',n*22+'ms');
   button.setAttribute('aria-label','Open '+p.title);
   button.onclick=()=>{i=n;openView()};
   // Keep the credit in the lower right when a square preview crops the original.
@@ -87,7 +88,15 @@ function display(){
  });
  work.replaceChildren(tiles);
 }
-function step(n){i=wrap(i+n);loadImage()}
+let slide;
+function step(n){
+ i=wrap(i+n);
+ slide?.cancel();
+ loadImage();
+ if(!motionPreference.matches&&stage.animate){
+  slide=stage.animate([{opacity:.35,transform:'translateX('+n*20+'px)'},{opacity:1,transform:'translateX(0)'}],{duration:260,easing:'cubic-bezier(.22,1,.36,1)'});
+ }
+}
 let z=1,x=0,y=0,points=new Map(),swipe=null;
 function paint(){$('locate').textContent=z>1?'Show full Orion':'Locate Orion Nebula';
  let w=stage.clientWidth,h=stage.clientHeight,ratio=large.naturalWidth/(large.naturalHeight||1)||1;
@@ -99,7 +108,7 @@ function resetZoom(){z=1;x=y=0;paint()}
 function scaleBy(f,cx=0,cy=0){let old=z;z=Math.min(6,Math.max(1,z*f));x=cx+(x-cx)*z/old;y=cy+(y-cy)*z/old;paint()}
 function loadImage(){ $('source').href=list[i].url;$('source').textContent=list[i].title+' ↗';$('locate').hidden=list[i].src!=='photos-1/photos-1/p-orion.webp';large.src=list[i].src;large.alt=list[i].alt;resetZoom()}
 function openView(){viewer.showModal();loadImage()}
-viewer.onclose=()=>{points.clear();swipe=null};
+viewer.onclose=()=>{slide?.cancel();points.clear();swipe=null};
 stage.onwheel=e=>{e.preventDefault();scaleBy(Math.exp(-e.deltaY*.0018),e.clientX-stage.clientWidth/2,e.clientY-stage.clientHeight/2)};
 stage.onpointerdown=e=>{if(e.button!==0)return;stage.setPointerCapture(e.pointerId);points.set(e.pointerId,e);swipe=points.size===1?e:null};
 const distance=()=>{let [a,b]=points.values();return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)};
@@ -130,8 +139,21 @@ function route(){
  
  if(viewer.open)viewer.close();
  if(about.open)about.close();
- if(landing){if(!reduce)play()}else{sky.pause();display()}
+ if(landing){if(!motionPreference.matches)play()}else{sky.pause();display()}
  window.scrollTo({top:0,behavior:'instant'});
 }
-window.addEventListener('hashchange',route);
+motionPreference.addEventListener('change',()=>{
+ if(motionPreference.matches){sky.pause();slide?.cancel()}
+ else if(document.documentElement.classList.contains('landing'))play()
+});
+window.addEventListener('hashchange',()=>{
+ if(motionPreference.matches){route();return}
+ if(document.startViewTransition){
+  document.startViewTransition(route);
+ }else{
+  route();
+  const target=location.hash==='#work'?$('gallery'):intro;
+  target.animate?.([{opacity:0},{opacity:1}],{duration:400,easing:'ease-out'});
+ }
+});
 route();
