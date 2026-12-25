@@ -7,7 +7,7 @@ function enter(){category="About";if(location.hash!=="#work")location.hash="work
 function home(){location.hash="home";route()}
 const wrap=n=>(n+list.length)%list.length;
 
-const groups=['About','Space','Skies','Street','Architecture','Nature','Concert'];
+const groups=['About','Space','Concert','Skies','Street','Architecture','Nature'];
 for(const name of groups){
  const b=document.createElement('button');
  b.textContent=name;
